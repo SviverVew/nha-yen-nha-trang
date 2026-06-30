@@ -1,0 +1,479 @@
+
+        /* --- Reset & Base Styles --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: #2b2b2b;
+            line-height: 1.6;
+            background-color: #ffffff;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- SECTION 1: PRODUCTION JOURNEY BANNER --- */
+        .journey-banner {
+            position: relative;
+            background-image: url('/assets/images/background-worker1.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            padding: 120px 0;
+            text-align: center;
+        }
+
+        .banner-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.58); 
+            z-index: 1;
+        }
+
+        .journey-container {
+            position: relative;
+            z-index: 2; 
+        }
+
+        .banner-badge {
+            display: inline-block;
+            background-color: #fcae3b; /* Màu cam thương hiệu */
+            color: #ffffff;
+            font-size: 10px;
+            font-weight: 700;
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            letter-spacing: 0.5px;
+        }
+
+        .banner-title {
+            font-size: 38px;
+            font-weight: 700;
+            color: #4a1515; /* Tone màu nâu đỏ trầm */
+            line-height: 1.3;
+            margin-bottom: 20px;
+        }
+
+        .banner-title .highlight-text {
+            color: #fcae3b; /* Màu cam nhấn mạnh cụm chữ */
+        }
+
+        .banner-subtitle {
+            font-size: 14px;
+            color: #555555;
+            line-height: 1.7;
+            font-weight: 500;
+        }
+
+
+        /* --- SECTION 2: 4-STEP PROCESS --- */
+        .process-section {
+            background-color: #ffffff;
+            padding: 90px 0;
+        }
+
+        .process-badge {
+            display: block;
+            font-size: 11px;
+            font-weight: 700;
+            color: #bfa37a; /* Màu vàng kim */
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+
+        .process-title {
+            font-size: 26px;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 60px;
+        }
+
+        /* Khối bao bọc cấu trúc đè lớp flex */
+        .process-content-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        /* Khối ảnh bên trái */
+        .process-image-box {
+            flex: 1.2;
+            max-width: 500px;
+            z-index: 1;
+        }
+
+        .process-img {
+            width: 100%;
+            height: auto;
+            border-radius: 16px;
+            display: block;
+            /* box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08); */
+        }
+
+        .process-card-box {
+            margin-top:85px;
+            flex: 1;
+            background-color: #F8AE19; 
+            padding: 20px 40px;
+            border-radius: 16px;
+            box-shadow: 0 15px 35px rgba(252, 174, 59, 0.25);
+            z-index: 2;
+            text-align: left;
+            color: #ffffff;
+        }
+
+        .step-number {
+            display: block;
+            font-size: 9px;
+            font-weight: 700;
+            color: #4a1515;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+        }
+
+        .step-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #4a1515;
+            margin-bottom: 15px;
+        }
+
+        .step-desc {
+            font-size: 10px;
+            color: #4F2A16;
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+
+        /* --- RESPONSIVE GIAO DIỆN (Tablet & Mobile) --- */
+        @media (max-width: 992px) {
+            .banner-title {
+                font-size: 30px;
+            }
+            
+            .process-content-wrapper {
+                flex-direction: column;
+                max-width: 100%;
+                gap: 30px;
+            }
+
+            .process-image-box {
+                max-width: 100%;
+                width: 100%;
+            }
+
+            .process-card-box {
+                margin-left: 0; /* Hủy hiệu ứng đè gối khi màn hình dọc */
+                width: 100%;
+                padding: 35px 25px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .journey-banner {
+                padding: 80px 0;
+            }
+            
+            .banner-title {
+                font-size: 24px;
+            }
+
+            .banner-subtitle {
+                font-size: 12px;
+            }
+
+            .process-title {
+                font-size: 20px;
+            }
+        }
+/* --- Khung giới hạn chiều rộng chung --- */
+.process-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- SECTION: GIAI ĐOẠN 02 – 03 (SPLIT BACKGROUND) --- */
+.stage-section {
+    position: relative;
+    display: flex;
+    min-height: 480px;
+    background-color: #ffffff;
+    overflow: hidden;
+}
+
+.stage-left-panel {
+    flex: 1;
+    background-color: #fcae3b; 
+    padding: 60px 40px 60px calc((100vw - 1200px) / 2 + 20px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #ffffff;
+    z-index: 2;
+}
+
+@media (max-width: 1240px) {
+    .stage-left-panel { padding-left: 40px; }
+}
+
+.stage-tag {
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #4a1515;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    opacity: 0.8;
+}
+
+.stage-main-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 35px;
+    position: relative;
+}
+
+.stage-main-title::before {
+    content: '';
+    position: absolute;
+    left: -15px;
+    top: 4px;
+    width: 3px;
+    height: 24px;
+    background-color: #4a1515;
+}
+
+.sub-step {
+    margin-bottom: 30px;
+    max-width: 420px;
+}
+
+.sub-step:last-child { margin-bottom: 0; }
+
+.sub-step-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #4a1515;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sub-step-title span {
+    font-size: 22px;
+    line-height: 1;
+}
+
+.sub-step-desc {
+    font-size: 12px;
+    color: #ffffff;
+    line-height: 1.6;
+    text-align: justify;
+    opacity: 0.9;
+}
+
+.stage-right-panel {
+    flex: 1.2;
+    position: relative;
+    background-image: url('/assets/images/background-worker3.png'); 
+    background-size: cover;
+    background-position: center;
+}
+
+/* Tạo dải màu vàng cam tiệp dần vào ảnh gốc bên phải */
+.stage-right-panel::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 300%;
+    background: linear-gradient(to right, #fcae3b, rgba(252, 174, 59, 0));
+    z-index: 1;
+}
+
+
+/* --- SECTION: BƯỚC CUỐI CÙNG (ĐÓNG GÓI) --- */
+.packing-section {
+    padding: 80px 0;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.packing-banner-wrapper {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.packing-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.packing-content-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(30, 41, 59, 0.45); /* Lớp phủ làm tối ảnh tăng độ tương phản chữ */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px 60px;
+    color: #ffffff;
+    text-align: left;
+}
+
+.packing-tag {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+.packing-title {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.packing-desc {
+    font-size: 13px;
+    max-width: 480px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    text-align: justify;
+}
+
+.packing-badges {
+    display: flex;
+    gap: 12px;
+}
+
+.p-badge {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #875e17;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 20px;
+}
+
+
+/* --- SECTION: CAM KẾT VÀNG --- */
+.commitment-section {
+    background-color: #fdf6e9; /* Màu kem nhạt đồng bộ ảnh mẫu */
+    padding: 80px 0 100px 0;
+    text-align: center;
+}
+
+.commitment-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #875e17; /* Màu thương hiệu */
+    margin-bottom: 50px;
+}
+
+.commitment-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.commitment-card {
+    background-color: #ffffff;
+    padding: 45px 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(135, 94, 23, 0.03);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.commitment-card:hover {
+    transform: translateY(-5px);
+}
+
+.com-icon-box {
+    width: 46px;
+    height: 46px;
+    background-color: #f7f4ed;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #bfa37a;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.com-card-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+}
+
+.com-card-desc {
+    font-size: 12px;
+    color: #666666;
+    line-height: 1.7;
+}
+
+
+/* --- RESPONSIVE WORK --- */
+@media (max-width: 992px) {
+    .stage-section { flex-direction: column; }
+    .stage-left-panel { padding: 50px 30px; }
+    .stage-right-panel { height: 300px; width: 100%; }
+    .stage-right-panel::before {
+        width: 100%;
+        background: linear-gradient(to bottom, #fcae3b, rgba(252, 174, 59, 0));
+    }
+
+    .packing-content-overlay { padding: 35px 30px; }
+    .packing-title { font-size: 22px; }
+
+    .commitment-grid { grid-template-columns: 1fr; gap: 25px; }
+}
+
+@media (max-width: 600px) {
+    .packing-content-overlay {
+        position: relative;
+        background-color: #1e293b;
+        padding: 30px 20px;
+    }
+    .packing-desc { max-width: 100%; }
+    .packing-badges { flex-direction: column; width: 100%; }
+    .p-badge { justify-content: center; text-align: center; display: flex; }
+    .commitment-title { font-size: 22px; }
+}

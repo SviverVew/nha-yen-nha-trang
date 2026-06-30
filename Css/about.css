@@ -1,0 +1,478 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color:#444;
+}
+
+/* ================= ABOUT ================= */
+
+.about{
+    background:#fff;
+    padding:90px 0;
+}
+
+.line{
+    width:45px;
+    height:3px;
+    background:#d9a520;
+    margin-bottom:20px;
+}
+
+.about h2{
+    font-weight:700;
+}
+
+.about p{
+    color:#777;
+    line-height:30px;
+}
+
+.number{
+    color:#d9a520;
+    font-weight:bold;
+}
+
+small{
+    letter-spacing:2px;
+    color:#999;
+}
+
+.btn-about{
+    background:#d9a520;
+    color:white;
+    border:none;
+    padding:13px 35px;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn-about:hover{
+    background:#c38d0c;
+}
+
+/* IMAGE */
+
+.image-box{
+    position:relative;
+    display:inline-block;
+}
+
+.main-img{
+    width:420px;
+    height:520px;
+    object-fit:cover;
+    border-radius:20px;
+    box-shadow:0 0px 0px rgba(0,0,0,.2);
+}
+
+.mission-card{
+
+    position:absolute;
+    bottom:30px;
+    left:-40px;
+
+    width:200px;
+
+    background:#fff;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+.mission-card h5{
+    color:#b77b44;
+    font-style:italic;
+}
+
+.mission-card p{
+    font-size:14px;
+    color:#777;
+    line-height:22px;
+}
+
+/* ================= WHY ================= */
+
+.why{
+
+    background:url("/assets/images/background-worker1.png") center center no-repeat;
+    background-size:cover;
+
+}
+
+.overlay{
+
+    background:rgba(255,255,255,.50);
+
+    padding:90px 0;
+
+}
+
+.reason-box{
+
+    background:#fff;
+
+    text-align:center;
+
+    padding:40px 25px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+    transition:.3s;
+
+}
+
+.reason-box:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.icon{
+
+    width:60px;
+
+    height:60px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:#d9a520;
+
+    color:white;
+
+    font-size:24px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin-bottom:20px;
+
+}
+
+.reason-box h6{
+
+    font-weight:bold;
+
+    margin-bottom:15px;
+
+}
+
+.reason-box p{
+
+    color:#777;
+
+    line-height:25px;
+
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+    .main-img{
+        width:100%;
+        height:auto;
+    }
+
+    .mission-card{
+        position:relative;
+        left:0;
+        bottom:20px;
+        margin:auto;
+    }
+
+}/*================ PRODUCTS ================*/
+
+.about-products{
+    padding:80px 0;
+    background:#fff;
+}
+
+.product-card{
+    position:relative;
+    overflow:hidden;
+    cursor:pointer;
+}
+
+.product-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    transition:.4s;
+}
+
+.product-card:hover img{
+    transform:scale(1.08);
+}
+
+.product-info{
+
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:0;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:14px 18px;
+
+    background:linear-gradient(to top,#f2a900,transparent);
+
+    color:#222;
+    font-weight:500;
+
+}
+
+.product-info i{
+    color:#3f2415;
+}
+
+
+/*================ CONSULT ================*/
+
+.consult{
+    background:#f6aa18;
+    padding:0;
+}
+
+.consult-wrapper{
+
+    display:flex;
+    min-height:180px;
+
+}
+
+.consult-left{
+
+    width:45%;
+    background:#5a2d17;
+    color:#fff;
+
+    padding:55px;
+
+    clip-path:polygon(0 0,100% 0,78% 100%,0 100%);
+
+}
+
+.consult-left small{
+
+    color:#dcb26a;
+    letter-spacing:1px;
+
+}
+
+.consult-left h2{
+
+    margin-top:10px;
+    font-size:42px;
+    font-weight:700;
+
+}
+
+.consult-right{
+
+    width:55%;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    gap:18px;
+
+}
+
+.consult-right input{
+
+    width:380px;
+    height:42px;
+
+    border:none;
+    outline:none;
+
+    border-radius:30px;
+
+    padding:0 20px;
+
+    background:#ffe1a0;
+
+}
+
+.consult-right button{
+
+    width:160px;
+    height:42px;
+
+    border:none;
+
+    border-radius:25px;
+
+    background:#4b2a17;
+
+    color:#fff;
+
+    transition:.3s;
+
+}
+
+.consult-right button:hover{
+
+    background:#2d180d;
+
+}
+/* ===== News ===== */
+
+.about-news{
+    padding:80px 0;
+    background:#fff;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:34px;
+    color:#5c3b1e;
+    margin-bottom:10px;
+    font-weight:700;
+}
+
+.section-title p{
+    color:#888;
+    font-size:15px;
+}
+
+.news-list{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.news-card{
+    background:#fff;
+    transition:.3s;
+}
+
+.news-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.news-content{
+    padding-top:18px;
+}
+
+.news-meta{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:13px;
+    color:#999;
+    margin-bottom:10px;
+}
+
+.tag{
+    background:#f4e4bf;
+    color:#8b5d1e;
+    padding:4px 10px;
+    border-radius:20px;
+    font-size:12px;
+}
+
+.news-content h3{
+    font-size:22px;
+    line-height:1.4;
+    margin-bottom:12px;
+    color:#2d2d2d;
+}
+
+.news-content p{
+    color:#777;
+    line-height:1.7;
+    margin-bottom:18px;
+}
+
+.news-content a{
+    color:#5c3b1e;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.news-card:hover{
+    transform:translateY(-6px);
+}
+
+/* ===== Partner ===== */
+
+.about-partner{
+    padding:80px 0;
+    background:#faf6f0;
+}
+
+.partner-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:22px;
+    margin-top:45px;
+}
+
+.partner-item{
+    background:#fff;
+    border-radius:12px;
+    height:110px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 2px 10px rgba(0,0,0,.05);
+    transition:.3s;
+}
+
+.partner-item img{
+    max-width:160px;
+    width:75%;
+}
+
+.partner-item:hover{
+    transform:translateY(-5px);
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+}
+
+/* ===== Responsive ===== */
+
+@media (max-width:991px){
+
+    .news-list{
+        grid-template-columns:1fr;
+    }
+
+    .partner-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media (max-width:576px){
+
+    .partner-grid{
+        grid-template-columns:1fr;
+    }
+
+    .section-title h2{
+        font-size:28px;
+    }
+
+}

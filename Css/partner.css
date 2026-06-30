@@ -1,0 +1,614 @@
+.partner-footer {
+    background: url("../assets/images/footer-background.svg") center/cover no-repeat;
+    min-height: 550px;
+
+    display: flex;
+    justify-content: center;   /* Căn ngang */
+    align-items: center;       /* Căn dọc */
+}
+
+.footer-content {
+    width: 100%;
+    max-width: 1200px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 60px;
+}
+
+.left {
+    width: 42%;
+    transform: translate(50px, -0px);
+
+}
+.left ul,
+.right ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+.right {
+    width: 42%;
+
+    display: flex;
+    gap: 40px;
+    transform: translate(20px, 150px);
+    align-items: flex-start;
+}
+.box{
+    color: #FFFFFF;
+}
+.number{
+    display: inline-block;
+    width: 50px;          
+    font-size: 20px;     
+    font-weight: 700;    
+    color: #000;
+}
+.small-title{
+    display: inline-block;
+    width: 50px;          
+    font-size:10px;     
+    font-weight: 700;    
+}
+.CamKetDoiTac{
+    padding-top: 15px;
+    display: inline-block;
+    font-size:13px;     
+    font-weight: 300;    
+}
+.QuyenLoiDoiTac{
+    padding-top: 15px;
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 300;    
+}
+.CamKetDoiTac>li{
+    margin-bottom: 10px;
+}
+
+.QuyenLoiDoiTac>li{
+    margin-bottom: 10px;
+}
+/* --- Reset & Base Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #2b2b2b;
+    line-height: 1.6;
+    background-color: #ffffff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- SECTION 1: HERO --- */
+.hero-section {
+    padding: 80px 0;
+    background-color: #ffffff;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 550px;
+}
+
+.badge {
+    display: inline-block;
+    background-color: #f7f4ed;
+    color: #bfa37a;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 6px 16px;
+    border-radius: 20px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.hero-title {
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+}
+
+.hero-desc {
+    font-size: 15px;
+    color: #666666;
+    margin-bottom: 35px;
+    text-align: justify;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #845400;
+    border: 1px solid #845400;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: white;
+    color: #845400;
+    border: 1px solid #845400;
+}
+
+.btn-secondary {
+     border: 1px solid #845400;
+    color: #845400;
+    background-color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #875e17;
+    color: white;
+}
+
+/* Hero Image & Badge */
+.hero-image-wrapper {
+    flex: 1;
+    position: relative;
+    max-width: 550px;
+}
+
+.hero-img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    display: block;
+    object-fit: cover;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.experience-badge {
+    position: absolute;
+    bottom: -20px;
+    left: -20px;
+    background-color: #fcae3b;
+    padding: 20px;
+    border-radius: 12px;
+    width: 140px;
+    box-shadow: 0 8px 20px rgba(252, 174, 59, 0.3);
+}
+
+.exp-number {
+    display: block;
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1;
+    margin-bottom: 5px;
+}
+
+.exp-text {
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.3;
+}
+
+
+/* --- SECTION 2: WHY CHOOSE US --- */
+.features-section {
+    background-color: #fdf6e9; /* Màu nền kem nhạt */
+    padding: 80px 0 100px 0;
+    text-align: center;
+}
+
+.features-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 50px;
+    position: relative;
+    display: inline-block;
+}
+
+/* Đường gạch chân nhỏ dưới tiêu đề */
+.features-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 3px;
+    background-color: #875e17;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background-color: #ffffff;
+    padding: 40px 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(135, 94, 23, 0.04);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-icon {
+    width: 50px;
+    height: 50px;
+    background-color: #f7f4ed;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #bfa37a;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+}
+
+.card-desc {
+    font-size: 13px;
+    color: #666666;
+    line-height: 1.6;
+}
+
+
+/* --- RESPONSIVE (Màn hình máy tính bảng & điện thoại) --- */
+@media (max-width: 992px) {
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 60px;
+    }
+    
+    .hero-desc {
+        text-align: center;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .experience-badge {
+        left: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-title {
+        font-size: 28px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+/* --- SECTION 3: TYPICAL PARTNERS --- */
+.partners-section {
+    background-color: #ffffff;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.partners-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #711a1a; /* Màu đỏ đô trầm theo thiết kế */
+    margin-bottom: 15px;
+}
+
+.partners-subtitle {
+    font-size: 13px;
+    color: #777777;
+    margin-bottom: 50px;
+    line-height: 1.6;
+}
+
+.partners-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.logo-item {
+    width: 130px;
+    height: 130px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    /* Hiệu ứng mờ nhẹ bao quanh logo giống ảnh */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+    transition: all 0.3s ease;
+}
+
+.logo-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+.logo-item img {
+    max-width: 85%;
+    max-height: 85%;
+    object-fit: contain;
+    filter: grayscale(20%); /* Giúp các logo trông đồng bộ hơn nếu lệch màu */
+}
+
+
+/* --- SECTION 4: REGISTRATION FORM --- */
+.register-section {
+    background-color: #fdf6e9; /* Đồng bộ nền kem của thiết kế */
+    padding: 90px 0;
+}
+
+.register-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.register-info {
+    flex: 1;
+    max-width: 480px;
+}
+
+.register-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+.register-desc {
+    font-size: 14px;
+    color: #666666;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+/* Danh sách contact bên trái */
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.contact-icon {
+    width: 42px;
+    height: 42px;
+    background-color: #f3dfc1; /* Màu vàng cam nhạt */
+    color: #875e17;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+.contact-text h4 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #875e17;
+    margin-bottom: 2px;
+}
+
+.contact-text p {
+    font-size: 14px;
+    font-weight: 600;
+    color: #2b2b2b;
+}
+
+/* Form Box bên phải */
+.register-form-wrapper {
+    flex: 1;
+    max-width: 560px;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(135, 94, 23, 0.05);
+}
+
+.partner-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    text-align: left;
+}
+
+.form-group label {
+    font-size: 10px;
+    font-weight: 700;
+    color: #777777;
+    letter-spacing: 0.5px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    background-color: #f5f5f5; /* Nền xám nhạt cho input */
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 12px 16px;
+    font-family: inherit;
+    font-size: 13px;
+    color: #333333;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    background-color: #ffffff;
+    border-color: #bfa37a;
+    box-shadow: 0 0 0 3px rgba(191, 163, 122, 0.1);
+}
+
+/* Tùy chỉnh riêng cho thẻ select */
+.select-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.form-group select {
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+}
+
+/* Tạo mũi tên xuống cho ô select */
+.select-wrapper::after {
+    content: '▼';
+    font-size: 10px;
+    color: #777777;
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.form-group textarea {
+    resize: none;
+}
+
+/* Nút Submit cuối form */
+.btn-submit {
+    width: 100%;
+    background-color: #875e17; /* Màu nâu vàng thương hiệu */
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 15px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-submit:hover {
+    background-color: #6e4c12;
+}
+
+
+/* --- RESPONSIVE BỔ SUNG --- */
+@media (max-width: 992px) {
+    .register-container {
+        flex-direction: column;
+        gap: 50px;
+    }
+    
+    .register-info {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .contact-list {
+        align-items: center;
+    }
+
+    .register-form-wrapper {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .form-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .register-form-wrapper {
+        padding: 25px 20px;
+    }
+
+    .register-title {
+        font-size: 28px;
+    }
+}
