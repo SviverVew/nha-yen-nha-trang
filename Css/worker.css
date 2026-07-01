@@ -22,7 +22,7 @@
         /* --- SECTION 1: PRODUCTION JOURNEY BANNER --- */
         .journey-banner {
             position: relative;
-            background-image: url('/assets/images/background-worker1.png');
+            background-image: url('../assets/images/background-worker1.png');
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
@@ -293,7 +293,7 @@
 .stage-right-panel {
     flex: 1.2;
     position: relative;
-    background-image: url('/assets/images/background-worker3.png'); 
+    background-image: url('../assets/images/background-worker3.png'); 
     background-size: cover;
     background-position: center;
 }

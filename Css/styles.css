@@ -103,7 +103,7 @@ footer {
     margin-top: 80px;
     position: relative;
     overflow: visible;
-    background-image: url('../Html/footer-background.svg');
+    background-image: url('../assets/images/footer-background.svg');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: top left;

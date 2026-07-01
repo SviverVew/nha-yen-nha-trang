@@ -98,7 +98,7 @@ small{
 
 .why{
 
-    background:url("/assets/images/background-worker1.png") center center no-repeat;
+    background:url("../assets/images/background-worker1.png") center center no-repeat;
     background-size:cover;
 
 }

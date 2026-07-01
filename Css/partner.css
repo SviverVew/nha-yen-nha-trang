@@ -3,8 +3,8 @@
     min-height: 550px;
 
     display: flex;
-    justify-content: center;   /* Căn ngang */
-    align-items: center;       /* Căn dọc */
+    justify-content: center;   
+    align-items: center;     
 }
 
 .footer-content {
@@ -446,7 +446,7 @@ body {
 .contact-icon {
     width: 42px;
     height: 42px;
-    background-color: #f3dfc1; /* Màu vàng cam nhạt */
+    background-color: #f3dfc1; 
     color: #875e17;
     border-radius: 50%;
     display: flex;
